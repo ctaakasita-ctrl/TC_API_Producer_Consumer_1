@@ -1,0 +1,18 @@
+{
+  "create": {
+    "name": "Goklas Barimbing",
+    "job": "QA Engineer"
+  },
+  "update": {
+    "name": "Goklas Barimbing Updated",
+    "job": "QA Engineer Update"
+  },
+  "target_user_id": 2,
+  "kafka_event": {
+    "userId": 2,
+    "email": "goklasxrpl@gmail.com",
+    "firstName": "Goklas",
+    "lastName": "Barimbing",
+    "action": "USER_FETCHED"
+  }
+}
