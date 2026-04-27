@@ -11,6 +11,16 @@
 - Katalon Studio installed
 - Java 11+
 
+## Create topic
+kafka-topics --create \
+  --bootstrap-server localhost:9092 \
+  --topic user-events \
+  --partitions 1 \
+  --replication-factor 1
+
+## Verify topic
+kafka-topics --list --bootstrap-server localhost:9092
+
 ## How to Run
 
 ### 1. Start Kafka
